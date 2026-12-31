@@ -27,7 +27,7 @@ const description = id => descriptions[id][lang]
 function showDomain(index) {
   current = (index + domains().length) % domains().length
   const d = domains()[current]
-  $('#model').src = './images/stack-' + (current + 1) + '.webp'
+  $('#model').src = './images/stack-' + (current + 1) + '.webp?v=2'
   $('#current').href = '#domain-' + d.id
   $('#current small').textContent = d.id + ' / 08'
   $('#current span').textContent = d.name

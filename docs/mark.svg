@@ -1,3 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 42" fill="#ffea00">
-  <path d="M11 1h33l-8 10H3zm-1 15h33l-8 10H2zM8 31h33l-8 10H0z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 100" fill="#ffea00">
+  <path d="M0 0h22v65H0z"/>
+  <circle cx="11" cy="89" r="11"/>
 </svg>

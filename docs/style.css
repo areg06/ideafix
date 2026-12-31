@@ -29,8 +29,8 @@ header{position:relative;border-bottom:1px solid var(--line);z-index:2}
 .bar,.actions,.brand,.lang,nav,.row,.text-link,.section-top,.search,footer,.dialog-head,.dialog-head b{display:flex;align-items:center}
 .bar,footer,.section-top,.dialog-head{justify-content:space-between}
 .bar{height:92px;gap:24px}
-.brand{font-size:34px;font-weight:800;line-height:1;letter-spacing:-.068em;gap:10px;padding-block:8px}
-.brand img{width:35px;height:auto}
+.brand{font-size:34px;font-weight:800;line-height:1;letter-spacing:-.055em;gap:.075em;padding-block:8px}
+.brand img{width:auto;height:.74em;flex:none}
 nav{gap:clamp(24px,3vw,52px);font-size:15px;font-weight:600}
 nav a,.lang,.text-link{min-height:44px}
 nav a{display:flex;align-items:center}
@@ -157,7 +157,6 @@ html:not(:lang(en)) dt{font-size:14px}
   .bar{height:84px}
   .actions{gap:20px}
   .brand{font-size:30px}
-  .brand img{width:31px}
   nav{gap:20px;font-size:14px}
   .pitch p{max-width:92%;margin:24px 0 32px}
   .row{gap:20px}
@@ -189,8 +188,7 @@ html:not(:lang(en)) dt{font-size:14px}
 @media(max-width:760px){
   .wrap{width:calc(100% - 44px)}
   .bar{height:72px;gap:12px}
-  .brand{font-size:27px;gap:7px}
-  .brand img{width:27px}
+  .brand{font-size:27px}
   .actions{gap:10px}
   .actions .btn{font-size:13px;min-height:44px;padding:10px 12px;gap:10px}
   .lang{gap:4px;min-width:44px;justify-content:center}
@@ -246,7 +244,6 @@ html:not(:lang(en)) dt{font-size:14px}
   .wrap{width:calc(100% - 32px)}
   .bar,.actions{gap:4px}
   .brand{font-size:24px}
-  .brand img{width:24px}
   .actions .btn{padding:10px 8px;font-size:12px}
   .row{gap:12px;font-size:14px}
   .btn{font-size:14px;padding:12px 14px;gap:12px}
