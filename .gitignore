@@ -1,0 +1,12 @@
+# This repository publishes the static website. Keep working material local.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+!/tests/
+.DS_Store
+.env*
+*.pem
+*.key
+*.pdf
+node_modules/

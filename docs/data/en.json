@@ -1,0 +1,322 @@
+[
+  {
+    "id": "01",
+    "name": "Business",
+    "tagline": "Strategy · Consulting · Transformation · Operations",
+    "serviceDomain": "Business Advisory & Transformation",
+    "services": [
+      {
+        "id": "S01.01",
+        "name": "Business Strategy Services"
+      },
+      {
+        "id": "S01.02",
+        "name": "Business Consulting & Diagnostic Services"
+      },
+      {
+        "id": "S01.03",
+        "name": "Business Transformation Services"
+      },
+      {
+        "id": "S01.04",
+        "name": "Business Operations & Process Services"
+      },
+      {
+        "id": "S01.05",
+        "name": "Market Research & Intelligence Services"
+      },
+      {
+        "id": "S01.06",
+        "name": "Business Development & Ecosystem Advisory"
+      },
+      {
+        "id": "S01.07",
+        "name": "Organization & Governance Advisory"
+      },
+      {
+        "id": "S01.08",
+        "name": "Business Performance Improvement Services"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "name": "Brand & Marketing",
+    "tagline": "Brand · Marketing · Communications · Creative",
+    "serviceDomain": "Brand, Marketing & Communications",
+    "services": [
+      {
+        "id": "S02.01",
+        "name": "Brand Strategy & Architecture Services"
+      },
+      {
+        "id": "S02.02",
+        "name": "Branding & Visual Identity Services"
+      },
+      {
+        "id": "S02.03",
+        "name": "Marketing Strategy & Planning Services"
+      },
+      {
+        "id": "S02.04",
+        "name": "Digital & Performance Marketing Services"
+      },
+      {
+        "id": "S02.05",
+        "name": "Communications & Public Relations Services"
+      },
+      {
+        "id": "S02.06",
+        "name": "Content & Media Services"
+      },
+      {
+        "id": "S02.07",
+        "name": "Creative & Campaign Services"
+      },
+      {
+        "id": "S02.08",
+        "name": "Customer Engagement & Brand Experience Services"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "name": "Sales & Growth",
+    "tagline": "Sales · Business Development · Go-to-Market · Expansion",
+    "serviceDomain": "Sales, Revenue & Growth",
+    "services": [
+      {
+        "id": "S03.01",
+        "name": "Sales Strategy & Sales Systems"
+      },
+      {
+        "id": "S03.02",
+        "name": "B2B Business Development Services"
+      },
+      {
+        "id": "S03.03",
+        "name": "Go-to-Market Services"
+      },
+      {
+        "id": "S03.04",
+        "name": "Revenue Operations & CRM Advisory"
+      },
+      {
+        "id": "S03.05",
+        "name": "Customer Acquisition & Retention Services"
+      },
+      {
+        "id": "S03.06",
+        "name": "Partnership & Channel Development"
+      },
+      {
+        "id": "S03.07",
+        "name": "Growth Strategy & Optimization Services"
+      },
+      {
+        "id": "S03.08",
+        "name": "Market Expansion & International Growth"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "name": "Technology & Digital",
+    "tagline": "Software · AI · Automation · Data",
+    "serviceDomain": "Technology, AI & Digital Solutions",
+    "services": [
+      {
+        "id": "S04.01",
+        "name": "Technology Strategy & Digital Transformation"
+      },
+      {
+        "id": "S04.02",
+        "name": "Software & Application Development"
+      },
+      {
+        "id": "S04.03",
+        "name": "AI Solutions & Intelligent Systems"
+      },
+      {
+        "id": "S04.04",
+        "name": "Business Automation & Systems Integration"
+      },
+      {
+        "id": "S04.05",
+        "name": "Enterprise Systems & CRM/ERP Solutions"
+      },
+      {
+        "id": "S04.06",
+        "name": "Data, Analytics & Business Intelligence"
+      },
+      {
+        "id": "S04.07",
+        "name": "UX/UI & Digital Product Experience"
+      },
+      {
+        "id": "S04.08",
+        "name": "Cloud, Infrastructure & Cybersecurity Solutions"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "name": "Product & Innovation",
+    "tagline": "Products · Innovation · Ventures · New Business",
+    "serviceDomain": "Product, Innovation & Venture Solutions",
+    "services": [
+      {
+        "id": "S05.01",
+        "name": "Product Strategy & Portfolio Advisory"
+      },
+      {
+        "id": "S05.02",
+        "name": "Product Discovery & Validation"
+      },
+      {
+        "id": "S05.03",
+        "name": "Product Design & MVP Development"
+      },
+      {
+        "id": "S05.04",
+        "name": "Product Management & Lifecycle Services"
+      },
+      {
+        "id": "S05.05",
+        "name": "Innovation Strategy & Programs"
+      },
+      {
+        "id": "S05.06",
+        "name": "Emerging Technology & Applied Research"
+      },
+      {
+        "id": "S05.07",
+        "name": "Venture Building & New Business Creation"
+      },
+      {
+        "id": "S05.08",
+        "name": "Startup & Innovation Ecosystem Programs"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "name": "Experience & Production",
+    "tagline": "Events · Expos · Experiences · Production",
+    "serviceDomain": "Events, Experiences & Production",
+    "services": [
+      {
+        "id": "S06.01",
+        "name": "Experience Strategy & Design"
+      },
+      {
+        "id": "S06.02",
+        "name": "Event Strategy, Planning & Management"
+      },
+      {
+        "id": "S06.03",
+        "name": "Expo & Exhibition Solutions"
+      },
+      {
+        "id": "S06.04",
+        "name": "Experiential Marketing & Brand Activations"
+      },
+      {
+        "id": "S06.05",
+        "name": "Spatial & Environmental Design"
+      },
+      {
+        "id": "S06.06",
+        "name": "Creative & Multimedia Production"
+      },
+      {
+        "id": "S06.07",
+        "name": "Physical Production & Fabrication"
+      },
+      {
+        "id": "S06.08",
+        "name": "Event Technology & Interactive Systems"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "People & Capability",
+    "tagline": "Organization · Talent · Leadership · Learning",
+    "serviceDomain": "People, Learning & Organizational Capability",
+    "services": [
+      {
+        "id": "S07.01",
+        "name": "People & Workforce Strategy"
+      },
+      {
+        "id": "S07.02",
+        "name": "Organizational Development Services"
+      },
+      {
+        "id": "S07.03",
+        "name": "Talent Acquisition & Management Advisory"
+      },
+      {
+        "id": "S07.04",
+        "name": "Leadership & Management Development"
+      },
+      {
+        "id": "S07.05",
+        "name": "Corporate Learning & Professional Education"
+      },
+      {
+        "id": "S07.06",
+        "name": "Culture & Employee Experience"
+      },
+      {
+        "id": "S07.07",
+        "name": "Performance & Talent Development"
+      },
+      {
+        "id": "S07.08",
+        "name": "Knowledge & Capability Management"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "name": "Finance & Performance",
+    "tagline": "Financial Strategy · Business Modeling · Performance",
+    "serviceDomain": "Financial Advisory & Performance",
+    "services": [
+      {
+        "id": "S08.01",
+        "name": "Financial Strategy & Planning"
+      },
+      {
+        "id": "S08.02",
+        "name": "Financial Modeling & Forecasting"
+      },
+      {
+        "id": "S08.03",
+        "name": "Business Economics & Pricing Advisory"
+      },
+      {
+        "id": "S08.04",
+        "name": "Budgeting & Financial Control"
+      },
+      {
+        "id": "S08.05",
+        "name": "Financial Performance & Analytics"
+      },
+      {
+        "id": "S08.06",
+        "name": "Investment Readiness & Capital Strategy"
+      },
+      {
+        "id": "S08.07",
+        "name": "Corporate Finance & Transaction Advisory"
+      },
+      {
+        "id": "S08.08",
+        "name": "Financial Risk & Governance"
+      }
+    ]
+  }
+]
