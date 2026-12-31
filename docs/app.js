@@ -1,5 +1,5 @@
 import { copy } from './text.js'
-import { matchStack } from './matcher.js'
+import { matchStack, serviceFilter } from './matcher.js'
 
 const $ = selector => document.querySelector(selector)
 const all = selector => [...document.querySelectorAll(selector)]
@@ -68,28 +68,25 @@ function directory() {
     catalog.append(group)
   }
 }
-const normalize = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 let beforeSearch = null
 function filter() {
-  const terms = normalize(query.value).split(' ').filter(Boolean)
+  const match = serviceFilter(query.value)
   let total = 0
-  if (terms.length && !beforeSearch) beforeSearch = new Set(all('.domain[open]').map(n => n.id))
+  if (match && !beforeSearch) beforeSearch = new Set(all('.domain[open]').map(n => n.id))
   for (const d of domains()) {
     const group = document.getElementById('domain-' + d.id)
     let count = 0
     for (const s of d.services) {
-      const labels = [d.name, d.tagline, d.serviceDomain, s.name, s.id, description(s.id), ...(s.capabilities || [])]
-      const content = normalize(labels.join(' '))
-      const hit = terms.every(word => content.includes(word))
+      const hit = !match || match(d, s, description(s.id))
       document.getElementById(s.id).hidden = !hit
       if (hit) count++
     }
     group.hidden = count === 0
-    group.open = terms.length ? count > 0 : !!beforeSearch?.has(group.id)
+    group.open = match ? count > 0 : !!beforeSearch?.has(group.id)
     total += count
   }
-  if (!terms.length) beforeSearch = null
-  $('#matches').textContent = terms.length ? total + ' / 64' : ''
+  if (!match) beforeSearch = null
+  $('#matches').textContent = match ? total + ' / 64' : ''
   $('#no-match').hidden = !!total
 }
 function clearFilter() {

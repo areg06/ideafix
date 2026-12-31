@@ -144,3 +144,16 @@ export function matchStack(text, catalog) {
     .sort((a, b) => a.service.phase - b.service.phase || a.at - b.at)
     .map(hit => hit.service.id)
 }
+
+// Match full service codes before splitting words. S04.04 must not match all of S04.
+export function serviceFilter(input) {
+  const code = input.trim().toUpperCase().match(/^S?(0[1-8])[. -](0[1-8])$/)
+  if (code) return (_, service) => service.id === 'S'+code[1]+'.'+code[2]
+  const words = normalize(input).split(' ').filter(Boolean)
+  if (!words.length) return null
+  return (domain, service, description) => {
+    const index = normalize([domain.name, domain.tagline, domain.serviceDomain,
+      service.name, service.id, description, ...(service.capabilities || [])].join(' '))
+    return words.every(word => index.includes(word))
+  }
+}

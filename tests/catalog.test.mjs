@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { copy } from '../docs/text.js'
-import { matchStack } from '../docs/matcher.js'
+import { matchStack, serviceFilter } from '../docs/matcher.js'
 
 const read = name => JSON.parse(readFileSync(new URL('../docs/data/'+name+'.json', import.meta.url)))
 const details = read('descriptions')
@@ -32,3 +32,13 @@ for (const lang of ['en', 'ru', 'hy']) {
     copy[lang].samples.forEach((q,i) => assert.deepEqual(matchStack(q,catalog), matchStack(copy.en.samples[i],en)))
   })
 }
+
+test('each exact code selects a single service in the browser directory', () => {
+  for (const id of ids) {
+    const filter = serviceFilter(id.toLowerCase())
+    const matches = en.flatMap(d => d.services.filter(s => filter(d, s, details[s.id].en)))
+    assert.deepEqual(matches.map(s => s.id),[id])
+  }
+  assert.equal(serviceFilter(' '),null)
+  assert.ok(serviceFilter('business strategy')(en[0], en[0].services[0], ''))
+})
